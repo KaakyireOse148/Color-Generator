@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    </head>
+    <body>
+        <div class="container">
+            <h1>Generate a Color Scheme</h1>
+            <div class="form">
+                <input  id='color-input'type="color">
+                <select id="scheme-input">
+                    <option value="monochrome">Monochrome</option>
+                    <option value="monochrome-dark">Monochrome-dark</option>
+                    <option value="monochrome-light">Monochrome-light</option>
+                    <option value="analogic">Analogic</option>
+                    <option value="complement">Complement</option>
+                    <option value="analogic-Complement">Analogic-Complement</option>
+                    <option value="triad">Triad</option>
+                    <option value="quad">Quad</option>
+                </select>
+                <button id="btn-el">Get color Scheme</button>
+            </div>
+            <div id='color-container'class="color-container">
+          <!-- COLOR SCHEME IS RENDERED IN THE JS FILE -->
+             <h1>Color Scheme Will Be Generated Here</h1>
+             
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
